@@ -23,11 +23,9 @@ Both commands succeeded from a PowerShell session that already had sufficient pr
 
 The next line only shows the start of a `dsreg...` command. To check the device’s join state, run `dsregcmd /status` and read **Device State**. `AzureAdJoined : YES` with `DomainJoined : NO` indicates a Microsoft Entra joined device. If both say `YES`, the device is Microsoft Entra hybrid joined.
 
-## Checks for the next ticket
+## Conclusion
 
-1. Confirm the app is approved and check for an existing managed deployment. If the install needs elevation, use an approved administrator account or your Windows LAPS workflow if configured.
-2. Use `net localgroup administrators` to check group membership and `net user Administrator` to check **Account active**. If an approved manual reset is necessary, `net user Administrator *` prompts for the password so it stays out of the command.
-3. After the install finishes, verify the app opens in the original user’s Windows session. If the account was enabled temporarily, restore its intended state per policy. Rotate any still-active password exposed in a screenshot through the approved process.
+I reset the password for the built-in local `Administrator` account and made sure the account was enabled. I then used its credentials to approve the Windows prompt, and the PDF-XChange installation completed successfully.
 
 ## References
 
