@@ -16,3 +16,4 @@ In this case I have blurred out the addresses.
 
 for the old heads out there, this can also be changed through an AD/DC under proxy address. SMTP or smtp should be added before the email address. 
 
+[2]screenshot2
