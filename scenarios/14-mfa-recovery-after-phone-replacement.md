@@ -19,7 +19,7 @@ The code and recovery flow are consistent with a **Temporary Access Pass (TAP)**
 - Check the failed sign-in’s **Authentication Details** and **Conditional Access** tabs. Compare the methods attempted with the methods allowed for that user. The options shown at sign-in are one piece of evidence. [Microsoft Learn — Sign-in log details](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details)
 - Confirm a recovery path before selecting **Require re-register MFA**. It removes registered phone numbers, Authenticator app registrations, and software OATH tokens, and deactivates hardware OATH tokens. [Microsoft Learn — Manage authentication methods](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings)
 
-![Require re-register MFA on the test user's Authentication methods page](../screenshots/mfa-new-phone/re-register-mfa.png)
+![Require re-register MFA on the test user's Authentication methods page](../screenshots/scenarios-screenshots/mfa-new-phone/re-register-mfa.png)
 
 ## How a Temporary Access Pass helps
 
